@@ -37,7 +37,7 @@ const Contact = () => {
     const { serviceId, templateId, publicKey, recipientEmail } = EMAILJS_CONFIG;
     const emailJsConfigValues = [serviceId, templateId, publicKey];
 
-    if (emailJsConfigValues.some((value) => value.includes(EMAILJS_PLACEHOLDER_TOKEN))) {
+    if (emailJsConfigValues.some((value) => !value?.trim() || value.includes(EMAILJS_PLACEHOLDER_TOKEN))) {
       setToast({
         message: translate('contact.configErrorToast'),
         type: 'error',
@@ -58,10 +58,10 @@ const Contact = () => {
       };
 
       await emailjs.send(
-        'service_m6mkmd6',
-        'template_j82nd7e',
+        serviceId,
+        templateId,
         templateParams,
-        'df2K3M-4pDZ7fQY3R'
+        publicKey
       );
 
       setToast({

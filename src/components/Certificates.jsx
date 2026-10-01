@@ -3,7 +3,7 @@ import { CERTIFICATES } from '../data/portfolio';
 import { useApp } from '../hooks/useApp';
 
 const Certificates = () => {
-  const { translate } = useApp();
+  const { language, translate } = useApp();
 
   return (
     <section id="certificates" aria-labelledby="certificates-title" className="scroll-mt-20 py-20 bg-white dark:bg-gray-900">
@@ -26,7 +26,7 @@ const Certificates = () => {
               <div className="relative h-64 bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-700 dark:to-gray-600 flex items-center justify-center overflow-hidden">
                 <img
                   src={cert.thumbnailUrl}
-                  alt={`Vista previa del certificado ${cert.title}`}
+                  alt={`${translate('certificates.preview')} ${cert.title[language.code]}`}
                   width="400"
                   height="256"
                   loading="lazy"
@@ -42,15 +42,15 @@ const Certificates = () => {
                 </div>
 
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
-                  {cert.title}
+                  {cert.title[language.code]}
                 </h3>
 
                 <p className="text-blue-600 dark:text-blue-400 font-medium mb-3">
-                  {cert.institution}
+                  {cert.institution[language.code]}
                 </p>
 
                 <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
-                  {cert.description}
+                  {cert.description[language.code]}
                 </p>
 
                 <a

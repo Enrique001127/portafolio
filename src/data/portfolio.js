@@ -65,11 +65,9 @@ export const SOCIAL_LINKS = [
 export const CV_FILES = {
   es: {
     url: 'https://drive.google.com/file/d/1tgACsvtuloK7k8e2P0wgisSQJCVZDapW/view?usp=drive_link',
-    filename: 'CV_Enrique_Martin_Martinez_ES.pdf',
   },
   en: {
     url: 'https://drive.google.com/file/d/1tgACsvtuloK7k8e2P0wgisSQJCVZDapW/view?usp=drive_link',
-    filename: 'CV_Enrique_Martin_Martinez_EN.pdf',
   },
 };
 
@@ -92,57 +90,68 @@ export const SKILLS = [
     name: 'JavaScript',
     level: 90,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
-    description: 'ES6+, Async/Await, DOM Manipulation',
+    description: { es: 'ES6+, Async/Await, manipulación del DOM', en: 'ES6+, Async/Await, DOM Manipulation' },
   },
   {
     id: 'react',
     name: 'React',
     level: 85,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
-    description: 'Hooks, Context API, Component Architecture',
+    description: { es: 'Hooks, Context API, arquitectura de componentes', en: 'Hooks, Context API, Component Architecture' },
   },
   {
     id: 'nodejs',
     name: 'Node.js',
     level: 75,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
-    description: 'Express, APIs, Server-side Development',
+    description: { es: 'Express, APIs, desarrollo del servidor', en: 'Express, APIs, Server-side Development' },
   },
   {
     id: 'html-css',
     name: 'HTML/CSS',
     level: 95,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
-    description: 'Semantic HTML, Flexbox, Grid, Animations',
+    description: { es: 'HTML semántico, Flexbox, Grid, animaciones', en: 'Semantic HTML, Flexbox, Grid, Animations' },
   },
   {
     id: 'tailwind',
     name: 'Tailwind CSS',
     level: 85,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg',
-    description: 'Utility-first, Responsive Design, Custom Components',
+    description: { es: 'Clases utilitarias, diseño adaptable, componentes personalizados', en: 'Utility-first, Responsive Design, Custom Components' },
   },
   {
     id: 'git',
     name: 'Git',
     level: 80,
     iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
-    description: 'Version Control, Branching, Collaboration',
+    description: { es: 'Control de versiones, ramas, colaboración', en: 'Version Control, Branching, Collaboration' },
   },
 ];
 
 export const OTHER_TECHNOLOGIES = [
   'Vite',
   'Webpack',
-  'REST APIs',
+  { es: 'APIs REST', en: 'REST APIs' },
   'JSON',
   'NPM',
-  'Responsive Design',
+  { es: 'Diseño adaptable', en: 'Responsive Design' },
   'SEO',
-  'Performance Optimization',
+  { es: 'Optimización de rendimiento', en: 'Performance Optimization' },
 ];
 
-export const COMING_SOON_PROJECTS = [
+export const PROJECTS = [
+  {
+    id: 'portfolio',
+    name: 'Portfolio',
+    description: {
+      es: 'Portafolio personal con React, diseño adaptable, dos idiomas, modo oscuro y formulario de contacto.',
+      en: 'Personal React portfolio with responsive design, two languages, dark mode and a contact form.',
+    },
+    stack: ['React', 'Tailwind CSS', 'Vite'],
+    demoUrl: 'https://portafolio-7ch6.vercel.app/',
+    repositoryUrl: 'https://github.com/Enrique001127/portafolio',
+  },
   {
     id: 'commerce-ui-lab',
     name: 'Commerce UI Lab',
@@ -175,10 +184,10 @@ export const COMING_SOON_PROJECTS = [
 export const CERTIFICATES = [
   {
     id: 'artificial-intelligence',
-    title: 'Inteligencia Artificial',
-    institution: 'Certificado de IA',
+    title: { es: 'Inteligencia Artificial', en: 'Artificial Intelligence' },
+    institution: { es: 'Certificado de IA', en: 'AI Certificate' },
     date: '2024',
-    description: 'Certificado de formación en Inteligencia Artificial',
+    description: { es: 'Certificado de formación en Inteligencia Artificial', en: 'Certificate of training in Artificial Intelligence' },
     pdfUrl: 'https://drive.google.com/file/d/1vhTfGTQV1Wky3hArI_OoyC1WrPwW_9kW/view?usp=sharing',
     thumbnailUrl: 'https://lh3.googleusercontent.com/d/1vhTfGTQV1Wky3hArI_OoyC1WrPwW_9kW=w400',
   },

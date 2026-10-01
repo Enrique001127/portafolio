@@ -1,4 +1,12 @@
 export const translations = {
+  'meta.description': {
+    es: 'Enrique Martín Martínez, desarrollador frontend especializado en JavaScript y React. Explora mis habilidades, proyectos y formas de contacto.',
+    en: 'Enrique Martín Martínez, frontend developer specializing in JavaScript and React. Explore my skills, projects and contact details.',
+  },
+  'projects.available': { es: 'Disponible', en: 'Available' },
+  'projects.collection': { es: 'Trabajo y proyectos', en: 'Work and projects' },
+  'skills.logo': { es: 'Logo de', en: 'Logo of' },
+  'certificates.preview': { es: 'Vista previa del certificado', en: 'Certificate preview:' },
   'skip.mainContent': { es: 'Saltar al contenido principal', en: 'Skip to main content' },
 
   'aria.primaryNavigation': { es: 'Navegación principal', en: 'Primary navigation' },
@@ -25,7 +33,7 @@ export const translations = {
     es: 'Especializado en JavaScript, React y desarrollo web moderno. Creando experiencias digitales excepcionales con código limpio y diseño intuitivo.',
     en: 'Specialized in JavaScript, React and modern web development. Creating exceptional digital experiences with clean code and intuitive design.',
   },
-  'hero.downloadCV': { es: 'Descargar CV', en: 'Download CV' },
+  'hero.viewCV': { es: 'Ver CV', en: 'View CV' },
   'hero.contact': { es: 'Contactar', en: 'Contact' },
 
   'about.title': { es: 'Sobre Mí', en: 'About Me' },
@@ -70,14 +78,14 @@ export const translations = {
 
   'projects.title': { es: 'Proyectos', en: 'Projects' },
   'projects.subtitle': {
-    es: 'Estoy preparando proyectos reales para demostrar criterio frontend, accesibilidad y calidad de implementación.',
-    en: 'I am preparing real projects to demonstrate frontend judgment, accessibility and implementation quality.',
+    es: 'Explora mi trabajo publicado y los proyectos que estoy preparando.',
+    en: 'Explore my published work and the projects I am preparing.',
   },
   'projects.note': {
-    es: 'Portafolio en construcción — proyectos en camino',
-    en: 'Portfolio under construction — projects on the way',
+    es: 'Más proyectos en desarrollo.',
+    en: 'More projects in development.',
   },
-  'projects.status': { es: 'Coming Soon', en: 'Coming Soon' },
+  'projects.status': { es: 'Próximamente', en: 'Coming Soon' },
   'projects.demo': { es: 'Demo', en: 'Demo' },
   'projects.github': { es: 'GitHub', en: 'GitHub' },
   'projects.tooltip': { es: 'En desarrollo', en: 'In development' },
@@ -102,7 +110,7 @@ export const translations = {
   'contact.namePlaceholder': { es: 'Enrique Martin', en: 'Enrique Martin' },
   'contact.emailPlaceholder': { es: 'enrique@gmail.com', en: 'enrique@gmail.com' },
   'contact.messagePlaceholder': {
-    es: 'Para que quieres mis habilidades',
+    es: 'Cuéntame sobre tu proyecto',
     en: 'How can I help with your project?',
   },
   'contact.send': { es: 'Enviar mensaje', en: 'Send message' },

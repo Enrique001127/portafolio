@@ -6,7 +6,7 @@ const getSkillLevelMetadata = (level) => {
 };
 
 const Skills = () => {
-  const { translate } = useApp();
+  const { language, translate } = useApp();
 
   return (
     <section id="skills" aria-labelledby="skills-title" className="scroll-mt-20 py-20 bg-gray-50 dark:bg-gray-800">
@@ -34,7 +34,7 @@ const Skills = () => {
                     <div className="w-12 h-12 flex items-center justify-center">
                       <img
                         src={skill.iconUrl}
-                        alt={`Logo de ${skill.name}`}
+                        alt={`${translate('skills.logo')} ${skill.name}`}
                         width="40"
                         height="40"
                         loading="lazy"
@@ -47,7 +47,7 @@ const Skills = () => {
                         {skill.name}
                       </h3>
                       <p className="text-sm text-gray-600 dark:text-gray-400">
-                        {skill.description}
+                        {skill.description[language.code]}
                       </p>
                     </div>
                   </div>
@@ -87,10 +87,10 @@ const Skills = () => {
           <div className="flex flex-wrap justify-center gap-3">
             {OTHER_TECHNOLOGIES.map((tech) => (
               <span
-                key={tech}
+                key={typeof tech === 'string' ? tech : tech.en}
                 className="px-4 py-2 bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 rounded-full shadow-md hover:shadow-lg transition-shadow duration-300 border border-gray-200 dark:border-gray-700"
               >
-                {tech}
+                {typeof tech === 'string' ? tech : tech[language.code]}
               </span>
             ))}
           </div>

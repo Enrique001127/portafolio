@@ -1,5 +1,5 @@
 import { ExternalLink, Github, Hammer } from 'lucide-react';
-import { COMING_SOON_PROJECTS } from '../data/portfolio';
+import { PROJECTS } from '../data/portfolio';
 import { useApp } from '../hooks/useApp';
 
 const Projects = () => {
@@ -10,7 +10,7 @@ const Projects = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-12 max-w-3xl text-center md:mb-16">
           <span className="mb-4 inline-flex items-center rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-800 dark:bg-blue-900/30 dark:text-blue-300">
-            {translate('projects.status')}
+            {translate('projects.collection')}
           </span>
           <h2 id="projects-title" className="mb-4 text-3xl font-bold text-gray-900 dark:text-white md:text-4xl">
             {translate('projects.title')}
@@ -21,7 +21,7 @@ const Projects = () => {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {COMING_SOON_PROJECTS.map((project) => (
+          {PROJECTS.map((project) => (
             <article
               key={project.id}
               className="group relative overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 p-6 shadow-lg transition-shadow duration-300 hover:shadow-xl motion-safe:transition-transform motion-safe:duration-300 motion-safe:hover:-translate-y-1 dark:border-gray-700 dark:bg-gray-800"
@@ -33,7 +33,7 @@ const Projects = () => {
                     <Hammer className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <span className="rounded-full border border-blue-200 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-blue-700 dark:border-blue-800 dark:bg-gray-900 dark:text-blue-300">
-                    {translate('projects.status')}
+                    {translate(project.demoUrl ? 'projects.available' : 'projects.status')}
                   </span>
                 </div>
 
@@ -55,34 +55,20 @@ const Projects = () => {
                   ))}
                 </div>
 
-                <div className="grid grid-cols-2 gap-3">
-                  <span className="group/tooltip relative" title={translate('projects.tooltip')}>
-                    <button
-                      type="button"
-                      disabled
-                      className="inline-flex min-h-11 w-full cursor-not-allowed items-center justify-center gap-2 rounded-lg border border-gray-300 bg-gray-100 px-4 py-2 text-sm font-semibold text-gray-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-500"
-                    >
+                {project.demoUrl && project.repositoryUrl ? (
+                  <div className="grid grid-cols-2 gap-3">
+                    <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700" aria-label={project.name + ': ' + translate('projects.demo')}>
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />
                       {translate('projects.demo')}
-                    </button>
-                    <span className="pointer-events-none absolute -top-9 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-xs font-medium text-white opacity-0 shadow-lg transition-opacity group-hover/tooltip:opacity-100">
-                      {translate('projects.tooltip')}
-                    </span>
-                  </span>
-                  <span className="group/tooltip relative" title={translate('projects.tooltip')}>
-                    <button
-                      type="button"
-                      disabled
-                      className="inline-flex min-h-11 w-full cursor-not-allowed items-center justify-center gap-2 rounded-lg border border-gray-300 bg-gray-100 px-4 py-2 text-sm font-semibold text-gray-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-500"
-                    >
+                    </a>
+                    <a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-gray-900" aria-label={project.name + ': GitHub'}>
                       <Github className="h-4 w-4" aria-hidden="true" />
                       {translate('projects.github')}
-                    </button>
-                    <span className="pointer-events-none absolute -top-9 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-md bg-gray-900 px-2 py-1 text-xs font-medium text-white opacity-0 shadow-lg transition-opacity group-hover/tooltip:opacity-100">
-                      {translate('projects.tooltip')}
-                    </span>
-                  </span>
-                </div>
+                    </a>
+                  </div>
+                ) : (
+                  <p className="text-sm font-medium text-gray-600 dark:text-gray-300">{translate('projects.tooltip')}</p>
+                )}
               </div>
             </article>
           ))}

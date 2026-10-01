@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Download } from 'lucide-react';
+import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
 import { CV_FILES, SOCIAL_LINKS } from '../data/portfolio';
 import { useApp } from '../hooks/useApp';
 
@@ -29,13 +29,12 @@ const Hero = () => {
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
               href={cvFile.url}
-              download={cvFile.filename}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex w-full max-w-xs items-center justify-center space-x-2 rounded-lg bg-blue-600 px-6 py-3 text-white transition-colors hover:bg-blue-700 sm:w-auto"
             >
-              <Download className="h-5 w-5" aria-hidden="true" />
-              <span>{translate('hero.downloadCV')}</span>
+              <ExternalLink className="h-5 w-5" aria-hidden="true" />
+              <span>{translate('hero.viewCV')}</span>
             </a>
             <a
               href="#contact"

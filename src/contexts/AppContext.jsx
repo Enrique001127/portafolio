@@ -9,6 +9,11 @@ export const AppProvider = ({ children }) => {
 
   useEffect(() => {
     document.documentElement.lang = language.code;
+    const description = translations['meta.description'][language.code];
+    ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]'].forEach((selector) => {
+      document.querySelector(selector)?.setAttribute('content', description);
+    });
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content', language.code === 'en' ? 'en_US' : 'es_ES');
   }, [language.code]);
 
   useEffect(() => {
