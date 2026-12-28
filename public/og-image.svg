@@ -19,10 +19,10 @@
   <circle cx="80" cy="560" r="220" fill="#93c5fd" opacity="0.32" />
   <rect x="96" y="92" width="1008" height="444" rx="36" fill="#ffffff" filter="url(#shadow)" />
   <rect x="126" y="122" width="948" height="384" rx="28" fill="url(#accent)" />
-  <text x="170" y="235" fill="#dbeafe" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="6">PORTAFOLIO</text>
-  <text x="170" y="320" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="800">Enrique Martín Martínez</text>
-  <text x="170" y="395" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="42" font-weight="700">Frontend Developer</text>
-  <text x="170" y="462" fill="#eff6ff" font-family="Arial, sans-serif" font-size="30">React · Vue · Angular · Tailwind CSS</text>
-  <rect x="870" y="186" width="112" height="112" rx="28" fill="#ffffff" opacity="0.95" />
-  <text x="895" y="259" fill="#2563eb" font-family="Arial, sans-serif" font-size="46" font-weight="800">EM</text>
+  <text x="170" y="218" fill="#dbeafe" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="6">PORTAFOLIO</text>
+  <text x="170" y="340" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="800">Enrique Martín Martínez</text>
+  <text x="170" y="405" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="42" font-weight="700">Frontend Developer</text>
+  <text x="170" y="464" fill="#eff6ff" font-family="Arial, sans-serif" font-size="30">React · JavaScript · Node.js · Tailwind CSS</text>
+  <rect x="924" y="152" width="112" height="112" rx="28" fill="#ffffff" opacity="0.95" />
+  <text x="980" y="224" fill="#2563eb" font-family="Arial, sans-serif" font-size="46" font-weight="800" text-anchor="middle">EM</text>
 </svg>
