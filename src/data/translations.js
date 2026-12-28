@@ -86,6 +86,8 @@ export const translations = {
     en: 'More projects in development.',
   },
   'projects.status': { es: 'Próximamente', en: 'Coming Soon' },
+  'projects.private': { es: 'Proyecto privado', en: 'Private project' },
+  'projects.privateNote': { es: 'El código y el acceso son privados.', en: 'The code and access are private.' },
   'projects.demo': { es: 'Demo', en: 'Demo' },
   'projects.github': { es: 'GitHub', en: 'GitHub' },
   'projects.tooltip': { es: 'En desarrollo', en: 'In development' },
