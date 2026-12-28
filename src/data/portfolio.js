@@ -67,7 +67,7 @@ export const CV_FILES = {
     url: '/cv-enrique-martin-martinez.pdf',
   },
   en: {
-    url: '/cv-enrique-martin-martinez.pdf',
+    url: '/cv-enrique-martin-martinez-en.pdf',
   },
 };
 
