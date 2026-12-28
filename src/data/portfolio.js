@@ -64,10 +64,10 @@ export const SOCIAL_LINKS = [
 
 export const CV_FILES = {
   es: {
-    url: 'https://drive.google.com/file/d/1tgACsvtuloK7k8e2P0wgisSQJCVZDapW/view?usp=drive_link',
+    url: '/cv-enrique-martin-martinez.pdf',
   },
   en: {
-    url: 'https://drive.google.com/file/d/1tgACsvtuloK7k8e2P0wgisSQJCVZDapW/view?usp=drive_link',
+    url: '/cv-enrique-martin-martinez.pdf',
   },
 };
 
