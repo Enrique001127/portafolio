@@ -178,6 +178,8 @@ export const PROJECTS = [
       en: 'Productivity app to manage tasks, priorities and statuses with a clear user experience.',
     },
     stack: ['Vue', 'Pinia', 'Tailwind CSS'],
+    demoUrl: 'https://taskflow-client-lyart.vercel.app/',
+    repositoryUrl: 'https://github.com/Enrique001127/taskflow-client',
   },
 ];
 
