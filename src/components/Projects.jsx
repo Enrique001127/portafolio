@@ -33,7 +33,7 @@ const Projects = () => {
                     <Hammer className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <span className="rounded-full border border-blue-200 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-blue-700 dark:border-blue-800 dark:bg-gray-900 dark:text-blue-300">
-                    {translate(project.demoUrl ? 'projects.available' : 'projects.status')}
+                    {translate(project.isPrivate ? 'projects.private' : project.demoUrl ? 'projects.available' : 'projects.status')}
                   </span>
                 </div>
 
@@ -67,7 +67,7 @@ const Projects = () => {
                     </a>
                   </div>
                 ) : (
-                  <p className="text-sm font-medium text-gray-600 dark:text-gray-300">{translate('projects.tooltip')}</p>
+                  <p className="text-sm font-medium text-gray-600 dark:text-gray-300">{translate(project.isPrivate ? 'projects.privateNote' : 'projects.tooltip')}</p>
                 )}
               </div>
             </article>

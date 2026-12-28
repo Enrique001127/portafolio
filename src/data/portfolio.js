@@ -153,6 +153,27 @@ export const PROJECTS = [
     repositoryUrl: 'https://github.com/Enrique001127/portafolio',
   },
   {
+    id: 'martin-aluminum',
+    name: 'Martin Aluminum and Screen',
+    description: {
+      es: 'Sitio web para un negocio de construcción y remodelación de patios en Florida, con servicios, galería, reseñas y formulario de contacto.',
+      en: 'Website for a patio construction and remodeling business in Florida, with services, a gallery, reviews and a contact form.',
+    },
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    demoUrl: 'https://martin-aluminum.vercel.app/',
+    repositoryUrl: 'https://github.com/Enrique001127/pagina-de-mi-tio-rober',
+  },
+  {
+    id: 'cambio-cuba-admin',
+    name: 'Cambio Cuba Admin',
+    description: {
+      es: 'Panel móvil de administración para gestionar saldos, ajustes y operaciones de cambio de divisas, con historial y app para Android.',
+      en: 'Mobile admin panel to manage balances, adjustments and currency exchange operations, with a history log and an Android app.',
+    },
+    stack: ['JavaScript', 'Supabase', 'Android'],
+    isPrivate: true,
+  },
+  {
     id: 'commerce-ui-lab',
     name: 'Commerce UI Lab',
     description: {
